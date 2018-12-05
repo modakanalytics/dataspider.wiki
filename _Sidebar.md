@@ -7,3 +7,4 @@
 * [DataSpider](https://github.com/modakanalytics/botworks/wiki/DataSpider)
     * [Metadata crawling made easy](https://github.com/modakanalytics/dataspider/wiki/DataSpider-101:-Meta-data-crawling-made-easy)
     * [Crawl IDs and Rollbacks](https://github.com/modakanalytics/dataspider/wiki/DataSpider-102:-Crawl-IDs-and-database-integrity)
+    * [CDC for metadata - The DataSpider approach]()

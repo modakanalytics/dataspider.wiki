@@ -1,7 +1,9 @@
 * [Home](https://github.com/modakanalytics/dataspider/wiki)
-* [BotWorks - Home](https://github.com/modakanalytics/BotWorks/wiki)
-* [Kosh     - Home](https://github.com/modakanalytics/kosh/wiki)
-* [Tutorials - Home](https://github.com/modakanalytics/tutorials/wiki)
+***
+* Related wikis
+  * [BotWorks](https://github.com/modakanalytics/BotWorks/wiki)
+  * [Kosh](https://github.com/modakanalytics/kosh/wiki)
+  * [Tutorials](https://github.com/modakanalytics/tutorials/wiki)
 ***
 
 * [DataSpider](https://github.com/modakanalytics/botworks/wiki/DataSpider)
